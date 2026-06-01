@@ -1,0 +1,8 @@
+{
+  "name": "DROID BASIC",
+  "description": "A mobile-first, AI-native development studio for Android, combining a code editor, live preview, and context-aware AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
